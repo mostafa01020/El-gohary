@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>اختيار الوجبة</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- شاشة الترحيب -->
+  <div id="welcome-screen">
+    <h1>أهلا بك في مطبخك الذكي</h1>
+  </div>
+
+  <!-- المحتوى الأساسي -->
+  <main class="container" id="main-content">
+    <header class="hero">
+      <h1>اهلا بيك 👋</h1>
+      <p class="subtitle">اختر الوجبة عشان تروح للصفحة الخاصة</p>
+    </header>
+
+    <section class="meals">
+      <a class="meal-card" href="breakfast.html">
+        <div class="emoji">🍳</div>
+        <h2>الفطار</h2>
+        <p class="desc">فطار يعلى المزاج</p>
+      </a>
+
+      <a class="meal-card" href="lunch.html">
+        <div class="emoji">🍛</div>
+        <h2>الغدا</h2>
+        <p class="desc">وجبة طاقة</p>
+      </a>
+
+      <a class="meal-card" href="dinner.html">
+        <div class="emoji">🍲</div>
+        <h2>العشا</h2>
+        <p class="desc">عشا خفيف ولذيذ</p>
+      </a>
+    </section>
+
+    
+  </main>
+
+  <!-- سكريبت الأنيميشن -->
+  <script>
+    setTimeout(() => {
+      document.getElementById("welcome-screen").style.display = "none";
+      document.getElementById("main-content").style.opacity = "1";
+    }, 4800);
+  </script>
+
+</body>
+</html>

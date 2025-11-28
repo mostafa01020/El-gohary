@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الغداء</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Cairo", sans-serif;
+      background-image: url("data:image/jpeg;base64==");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: rgb(180, 167, 167);
+      text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      padding-top: 50px;
+      min-height: 100vh;
+      background-color: rgb(80, 80, 104);
+    }
+
+    .box {
+      background: rgba(0,0,0,0.55);
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .meal-link {
+      display: block;
+      background: rgba(255,255,255,0.15);
+      padding: 15px;
+      margin: 10px 0;
+      width: 300px;
+      text-align: center;
+      border-radius: 12px;
+      font-size: 20px;
+      color: #ffd27f;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .meal-link:hover {
+      background: rgba(255,255,255,0.25);
+      transform: scale(1.05);
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <div class="box">
+    <h1>🍛 صفحة الغداء</h1>
+    <p>اختر الوجبة لعرض الصور</p>
+    <a href="index.html" style="color:#ffd27f; font-size:18px;">⬅ رجوع للصفحة الرئيسية</a>
+  </div>
+
+  <!-- روابط الوجبات -->
+  <a class="meal-link" href="meal1.html">نودلز صينيه بالدجاج</a>
+  <a class="meal-link" href="meal2.html">فته ارز ودجاج </a>
+  <a class="meal-link" href="meal3.html"> اكواب سمبوسه الشاورما</a>
+
+</body>
+</html>
